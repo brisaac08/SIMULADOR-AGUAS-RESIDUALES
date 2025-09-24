@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #f0f4ff, #ffffff);
+}
+
+.App {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.dashboard {
+  max-width: 1000px;
+  width: 100%;
+}
+
+.header {
+  background: linear-gradient(to right, #3b82f6, #6366f1);
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.nav-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.nav-buttons button {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #3b82f6;
+  background: white;
+  color: #3b82f6;
+  cursor: pointer;
+}
+
+.nav-buttons button.active {
+  background: #3b82f6;
+  color: white;
+}
+
+.info-panel {
+  background: #eef4ff;
+  border-left: 4px solid #3b82f6;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.tarjetas-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.tarjeta {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+.tarjeta-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.icon {
+  font-size: 2rem;
+  margin-right: 10px;
+}
+
+.status {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.tarjeta-slider {
+  margin: 15px 0;
+}
+
+.range-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: gray;
+}
+
+.tarjeta-explicacion {
+  background: #f9fafb;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
